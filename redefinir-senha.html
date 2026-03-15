@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Nova senha</title>
+<nav class="navbar navbar-dark bg-dark">
+    <div class="container">
+    
+    <a class="navbar-brand">Sistema de Liberação</a>
+    
+    <div>
+    
+    <a href="index.html" class="btn btn-light">Registrar</a>
+    
+    <a href="admin.html" class="btn btn-light">Registros</a>
+    
+    <a href="dashboard.html" class="btn btn-light">Dashboard</a>
+    
+    <a href="alunos.html" class="btn btn-light">Alunos</a>
+    
+    <a href="turmas.html" class="btn btn-light">Turmas</a>
+    
+    <a href="profissionais.html" class="btn btn-light">Profissionais</a>
+    
+    </div>
+    
+    </div>
+    </nav>
+
+<link rel="stylesheet"
+href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+
+</head>
+
+<body>
+
+<div class="container mt-5" style="max-width:400px">
+
+<h3>Nova senha</h3>
+
+<input
+type="password"
+id="senha"
+class="form-control mt-3"
+placeholder="Nova senha">
+
+<button
+class="btn btn-primary mt-3 w-100"
+onclick="novaSenha()">
+
+Salvar senha
+
+</button>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js"></script>
+
+<script src="js/supabase.js"></script>
+
+<script src="js/auth.js"></script>
+
+</body>
+
+</html>
